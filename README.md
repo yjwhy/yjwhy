@@ -5,7 +5,7 @@
 <h4>
 
 <p align="center">
- 🌍  Based in Auckland (New Zealand) </br>
+ 🌍  Based in Seoul (Korea), previously in Auckland (New Zealand) </br>
 </p>
 
 
